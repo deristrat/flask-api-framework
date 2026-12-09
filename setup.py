@@ -3,7 +3,7 @@ import setuptools
 
 setuptools.setup(
     name="Flask-API-Framework",
-    version="0.0.4",
+    version="0.0.6",
     keywords="flask api framework",
     description="Flask API Framework",
     long_description="Please see the project links.",
@@ -16,7 +16,7 @@ setuptools.setup(
     python_requires=">=3.7",
     install_requires=[
         "flask >= 2.0.0",
-        "marshmallow ~= 3.18.0",
+        "marshmallow >= 3.26.2, < 4",
     ],
     extras_require={
         "test": [
